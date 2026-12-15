@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b0f14;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 24px;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #4ade80;
+    font-size: 36px;
+}
+
+header p {
+    color: #9ca3af;
+}
+
+.badge {
+    background: #153b28;
+    color: #4ade80;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+#chat-box {
+    height: 55vh;
+    overflow-y: auto;
+    background: #111827;
+    border: 1px solid #263244;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    max-width: 85%;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user {
+    background: #166534;
+    align-self: flex-end;
+}
+
+.assistant {
+    background: #1f2937;
+    align-self: flex-start;
+}
+
+#chat-form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    background: #111827;
+    color: white;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #22c55e;
+    color: #000;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#status {
+    color: #9ca3af;
+    font-size: 13px;
+    padding: 12px 0;
+    min-height: 40px;
+}
+
+#clear-button {
+    margin-top: 15px;
+    background: #1f2937;
+    color: #9ca3af;
+}
+#provider {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    color-scheme: dark;
+}
+
+#provider:focus {
+    border-color: #22c55e;
+}
+
+#provider:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+label[for="provider"] {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-right: 8px;
+}

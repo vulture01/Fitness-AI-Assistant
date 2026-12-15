@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Fitness AI</h1>
+            <p>Your personal AI fitness assistant</p>
+            <label for="provider">Select AI Provider:</label>
+
+<select id="provider">
+    <option value="ollama">Ollama - Local AI</option>
+    <option value="openrouter">OpenRouter - Cloud AI</option>
+</select>
+        </header>
+
+        <div id="chat-box">
+            <div class="message assistant">Hello! Ask me anything about workouts, nutrition, or recovery.</div>
+        </div>
+
+        <div id="status"></div>
+
+        <form id="chat-form">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask your fitness assistant..."
+                autocomplete="off"
+                maxlength="8000"
+                required
+            >
+            <button id="send-button" type="submit">Send</button>
+        </form>
+
+        <button id="clear-button">Clear conversation</button>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
