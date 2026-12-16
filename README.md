@@ -300,6 +300,9 @@ providers.
 - Automated testing and comprehensive benchmarking have not been
   implemented.
 - Designed for local development rather than public production deployment.
+- System prompt restrictions are susceptible to prompt injection.
+- Strengthened system instructions reduce but do not eliminate
+  prompt injection risks.
 
 ## Future Improvements
 
