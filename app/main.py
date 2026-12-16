@@ -4,14 +4,14 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 from pathlib import Path
 from typing import Literal
-from providers.ollama_provider import generate_response as ollama_generate
-from providers.ollama_provider import get_models
-from providers.openrouter_provider import generate_response as openrouter_generate
+from app.providers.ollama_provider import generate_response as ollama_generate
+from app.providers.openrouter_provider import generate_response as openrouter_generate
+from app.providers.ollama_provider import get_models
 import requests
 
 app = FastAPI(title="Fitness AI Assistant", version="1.0.0")
 
-frontend_path = Path(__file__).parent / "frontend"
+frontend_path = Path(__file__).resolve().parent.parent / "frontend"
 
 app.mount(
     "/static",
@@ -19,7 +19,7 @@ app.mount(
     name="static"
 )
 
-prompt_path = Path(__file__).with_name("prompt_config.txt")
+prompt_path = Path(__file__).resolve().parent.parent / "prompts" / "fitness_prompt.txt"
 system_prompt = prompt_path.read_text(encoding="utf-8")
 
 
